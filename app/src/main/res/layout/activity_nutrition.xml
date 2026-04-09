@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:background="#DB1659"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".NutritionActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="NUTRITION ADVICE"
+            android:textAlignment="center"
+            android:textColor="#151718"
+            android:textSize="25sp"
+            android:textStyle="bold"
+            android:background="@drawable/shape"
+            android:padding="10dp"/>
+
+
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="250dp"
+            android:src="@drawable/nutritionadvice1"
+            android:scaleType="center"/>
+        <TextView
+            android:id="@+id/recipesText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Nutritional advice\n\n1.Eat a Balanced Diet\n\ Include all food groups in your meals that is Carbohydrates, Proteins,Healthy fats,Vitamins and minerals.\n\n2.Fill Half Your Plate with Vegetables and Fruits\n\Try to eat a variety of colors:\n\Green (spinach, broccoli)\n\Orange (carrots, mangoes)\n\Red (tomatoes, apples)\n\n3.Choose Whole Foods\n\Fresh foods instead of processed snacks\n\n4.Stay Hydrated\n\Drink 6–8 glasses of water daily\n\n5.Be Consistent\n\Healthy eating is not about perfection \n\it’s about daily habits over time. "
+            android:textSize="20sp"
+            android:padding="16dp"/>
+
+
+
+    </LinearLayout>
+
+
+</ScrollView>

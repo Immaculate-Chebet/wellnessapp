@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:background="#E91E63"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".HydrationAlertActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="HYDRATION ALERT"
+            android:textAlignment="center"
+            android:textColor="#0D569E"
+            android:background="@drawable/shape"
+
+            android:textSize="25sp"
+            android:textStyle="bold" />
+
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="250dp"
+            android:src="@drawable/hyicon"
+            android:scaleType="center"/>
+        <TextView
+            android:id="@+id/recipesText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🚨 Signs You Need a Hydration Alert\n\n1.Feeling tired or low energy\n\n2.Headaches\n\n3.Dry lips or mouth\n\n4.Dark yellow urine\n\💡 Tips to Stay Hydrated\n\n i.Carry a water bottle everywhere\n\n ii.Drink before you feel thirsty\n\n iii.Eat water-rich foods (fruits, vegetables)\n\niv.Set goals (e.g., 2–3 liters per day depending on your body and activity)"
+            android:textSize="20sp"
+            android:padding="16dp"/>
+
+
+
+    </LinearLayout>
+
+
+</ScrollView>

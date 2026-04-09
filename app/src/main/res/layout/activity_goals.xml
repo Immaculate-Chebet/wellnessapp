@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:background="#CE094C"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".GoalsActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="WEEKLY GOALS"
+            android:textAlignment="center"
+            android:textColor="#0D569E"
+            android:background="@drawable/shape"
+            android:textSize="25sp"
+            android:textStyle="bold" />
+
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="250dp"
+            android:src="@drawable/goals"
+            android:scaleType="center"/>
+        <TextView
+            android:id="@+id/recipesText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text=" 🏋️ Fitness\n\n1.Do Push-up workouts 3 times this week\n\n2.Walk or jog for 30 minutes, 4 days\n\n3.Try one Yoga session\n\📚 Learning\n\n i.Study for 5 hours total this week\n\n ii.Finish 2 chapters of a book\n\n iii.Practice a new skill for 20 minutes daily\n\💼 Work / Productivity\n\n a.Complete 3 important tasks\n\n b.Organize your workspace\n\n c.Reduce distractions (e.g., limit social media time)\n\🧠 Personal Growth\n\n1.Journal 4 times this week\n\n2.Meditate for 10 minutes daily\n\n3.Practice gratitude each day\n\🏠 Lifestyle / Health\n\n i.Drink 6–8 glasses of water daily\n\n ii.Sleep at least 7 hours per night\n\n iii.Eat balanced meals most days"
+            android:textSize="20sp"
+            android:padding="16dp"/>
+
+
+    </LinearLayout>
+
+
+</ScrollView>

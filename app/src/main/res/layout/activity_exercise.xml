@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:background="#E91E63"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".ExerciseActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="EXERCISES"
+            android:textAlignment="center"
+            android:textColor="#15171A"
+            android:textSize="25sp"
+            android:background="@drawable/shape"
+            android:textStyle="bold" />
+
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="250dp"
+            android:src="@drawable/exicon"
+            android:scaleType="center"/>
+        <TextView
+            android:id="@+id/recipesText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Exercises\n\n1.To build muscle and increase power do\n\n a.Push-ups\n\n b.Squats\n\n c.Deadlift\n\n2.Improve heart and lung health.\n\n i.Running\n\n ii.Cycling\n\n iii.Jump rope \n\n3.Increase range of motion and reduce injury risk.\n\1.Stretching\n\n2.Yoga\n\n4.Help stability and prevent falls.\n\na.Single-leg stand\n\nb.Tai chi"
+            android:textSize="20sp"
+            android:padding="16dp"/>
+
+
+
+    </LinearLayout>
+
+
+
+</ScrollView>
