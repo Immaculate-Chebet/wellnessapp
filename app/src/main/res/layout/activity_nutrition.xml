@@ -40,6 +40,14 @@
             android:textSize="20sp"
             android:padding="16dp"/>
 
+        <Button
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:id="@+id/rewardAd"
+            android:text="Get reward"
+            android:textSize="32sp"
+            android:backgroundTint="#9C27B0"/>
+
 
 
     </LinearLayout>
